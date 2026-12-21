@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#0f172a" id="meta-theme">
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <link rel="apple-touch-icon" href="data:image/png;base64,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">
+    <script>
+        // Apply saved theme before the page draws (no flash). Default: follow the phone's setting.
+        (function () {
+            var t; try { t = localStorage.getItem('uc_theme'); } catch (e) {}
+            if (t !== 'light' && t !== 'dark') t = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <title>URBAN CASA | Premium Catalog</title>
+
+    <!-- Rich link previews (WhatsApp / iMessage) -->
+    <meta name="title" content="URBAN CASA | Premium Furniture Catalog">
+    <meta name="description" content="Explore our latest luxury furniture collections and upgrade your living space today.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="URBAN CASA | Premium Furniture Catalog">
+    <meta property="og:description" content="Explore our latest luxury furniture collections.">
+    <!-- REPLACE THIS LINK WITH YOUR BRAND LOGO OR BANNER IMAGE (full https:// link) -->
+    <meta property="og:image" content="YOUR_PREVIEW_IMAGE_LINK_HERE">
+
+    <!-- iPhone home-screen app -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Urban Casa">
+
+    <!-- Speed: open connections early, load fonts without blocking the page -->
+    <link rel="preconnect" href="https://furniture-catalogue-5beec-default-rtdb.firebaseio.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" media="print" onload="this.media='all'"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@800;900&display=swap">
+
+    <style>
+        :root {
+            --bg: #0f172a;
+            --bg-gradient: radial-gradient(circle at top left, #1e293b, #0f172a 70%);
+            --bg-fade0: rgba(15, 23, 42, 0);
+            --header-bg: rgba(15, 23, 42, 0.82);
+            --surface: #0b1222;
+            --surface-2: #0f172a;
+            --glass-bg: rgba(255, 255, 255, 0.07);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --input-bg: rgba(255, 255, 255, 0.06);
+            --focus-bg: rgba(99, 102, 241, 0.08);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent: #6366f1;
+            --on-accent: #ffffff;
+            --good: #4ade80;
+            --neutral: #fbbf24;
+            --bad: #f87171;
+            --promo-bg: linear-gradient(90deg, rgba(99,102,241,0.25), rgba(99,102,241,0.1));
+            --promo-border: rgba(99, 102, 241, 0.6);
+            --promo-text: #e0e7ff;
+            --sk1: rgba(255,255,255,0.05);
+            --sk2: rgba(255,255,255,0.11);
+            --tile-bg: #1e293b;
+            --tile-shadow: 0 4px 14px rgba(0,0,0,0.25);
+            --toast-bg: #1e293b;
+            --toast-text: #ffffff;
+            --avatar-bg: rgba(99, 102, 241, 0.25);
+            --badge-admin-bg: rgba(99,102,241,0.3);
+            --badge-admin-fg: #c7d2fe;
+            --badge-staff-bg: rgba(74,222,128,0.18);
+            --logo-filter: invert(1);
+            --call-bg: rgba(255,255,255,0.1);
+            --call-text: #ffffff;
+            --wa: #25D366;
+            --wa-dark: #128C7E;
+            --safe-b: env(safe-area-inset-bottom, 0px);
+            --safe-t: env(safe-area-inset-top, 0px);
+            color-scheme: dark;
+        }
+        html[data-theme="light"] {
+            --bg: #f6f4f0;
+            --bg-gradient: radial-gradient(circle at top left, #ffffff, #f3f0ea 70%);
+            --bg-fade0: rgba(246, 244, 240, 0);
+            --header-bg: rgba(250, 249, 246, 0.88);
+            --surface: #f6f4f0;
+            --surface-2: #ffffff;
+            --glass-bg: #ffffff;
+            --glass-border: rgba(17, 24, 39, 0.10);
+            --input-bg: #ffffff;
+            --focus-bg: #ffffff;
+            --text-primary: #111827;
+            --text-secondary: #6b7280;
+            --accent: #111827;
+            --on-accent: #ffffff;
+            --good: #15803d;
+            --neutral: #b45309;
+            --bad: #dc2626;
+            --promo-bg: #111827;
+            --promo-border: #111827;
+            --promo-text: #ffffff;
+            --sk1: rgba(17,24,39,0.05);
+            --sk2: rgba(17,24,39,0.10);
+            --tile-bg: #e7e3dc;
+            --tile-shadow: 0 4px 14px rgba(17,24,39,0.08);
+            --toast-bg: #111827;
+            --toast-text: #ffffff;
+            --avatar-bg: #ece8e1;
+            --badge-admin-bg: #111827;
+            --badge-admin-fg: #ffffff;
+            --badge-staff-bg: rgba(21,128,61,0.12);
+            --logo-filter: none;
+            --call-bg: #ffffff;
+            --call-text: #111827;
+            color-scheme: light;
+        }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg); background-image: var(--bg-gradient); background-attachment: fixed;
+            color: var(--text-primary); min-height: 100vh; min-height: 100dvh;
+            -webkit-tap-highlight-color: transparent; -webkit-font-smoothing: antialiased;
+            overscroll-behavior-y: none; transition: background-color .25s, color .25s;
+        }
+        body.lock { overflow: hidden; }
+        button, input, select, textarea { font-family: inherit; }
+        /* 16px inputs stop iPhone from zooming in when tapping a field */
+        input, select, textarea { font-size: 16px; }
+        .hidden { display: none !important; }
+        .logo { filter: var(--logo-filter); display: block; user-select: none; -webkit-user-select: none; pointer-events: none; }
+
+        /* ---------- HEADER ---------- */
+        .topbar {
+            position: sticky; top: 0; z-index: 50;
+            padding: calc(var(--safe-t) + 10px) 14px 10px;
+            background: var(--header-bg);
+            backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .topbar-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+        .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+        .brand .logo-mark { height: 36px; width: auto; }
+        .brand .logo-word { height: 15px; width: auto; max-width: 46vw; }
+        .top-actions { display: flex; gap: 8px; align-items: center; }
+        .round-btn {
+            width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--glass-border);
+            background: var(--glass-bg); color: var(--text-primary); font-size: 1.05rem;
+            display: grid; place-items: center; cursor: pointer; padding: 0; text-decoration: none; flex-shrink: 0;
+        }
+        .round-btn:active { transform: scale(0.92); }
+        .hello { font-size: 0.75rem; color: var(--text-secondary); max-width: 70px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        @media (max-width: 520px) { .hello { display: none; } }
+
+        /* ---------- MAIN ---------- */
+        .main { max-width: 900px; margin: 0 auto; padding: 14px 12px calc(110px + var(--safe-b)); }
+        .promo-banner {
+            background: var(--promo-bg); border: 1px solid var(--promo-border); color: var(--promo-text);
+            padding: 11px 14px; border-radius: 14px; margin-bottom: 14px;
+            text-align: center; font-size: 0.9rem; font-weight: 700; line-height: 1.35;
+        }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); gap: 14px; } }
+        @media (min-width: 900px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+
+        .tile {
+            position: relative; aspect-ratio: 1 / 1; border-radius: 16px; overflow: hidden;
+            text-decoration: none; color: #fff; display: flex; align-items: flex-end;
+            border: 1px solid var(--glass-border);
+            background: linear-gradient(110deg, var(--sk1) 30%, var(--sk2) 50%, var(--sk1) 70%);
+            background-size: 250% 100%; animation: shimmer 1.4s linear infinite;
+            box-shadow: var(--tile-shadow); transition: transform .15s;
+            contain: content;
+        }
+        .tile.loaded { animation: none; background: var(--tile-bg); }
+        .tile:active { transform: scale(0.96); }
+        .tile.no-link { cursor: default; }
+        .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s; }
+        .tile img.in { opacity: 1; }
+        .tile .shade { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0) 35%, rgba(0,0,0,0.85) 100%); }
+        .tile .t-title {
+            position: relative; z-index: 2; padding: 12px; width: 100%;
+            font-weight: 800; font-size: 0.98rem; line-height: 1.2; text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+            display: flex; justify-content: space-between; align-items: flex-end; gap: 6px;
+        }
+        .tile .t-title .arrow { font-size: 0.85rem; opacity: 0.8; flex-shrink: 0; }
+        .skeleton { pointer-events: none; }
+        @keyframes shimmer { from { background-position: 125% 0; } to { background-position: -125% 0; } }
+        .empty { grid-column: 1 / -1; text-align: center; color: var(--text-secondary); padding: 50px 20px; }
+
+        /* ---------- BOTTOM ACTION BAR ---------- */
+        .bottom-bar {
+            position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+            padding: 12px 14px calc(12px + var(--safe-b));
+            background: linear-gradient(to top, var(--bg) 60%, var(--bg-fade0));
+        }
+        .bar-inner { max-width: 520px; margin: 0 auto; display: flex; gap: 10px; }
+        .wa-btn {
+            flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px;
+            background: var(--wa); color: #fff; text-decoration: none; border: none; cursor: pointer;
+            padding: 16px 18px; border-radius: 16px; font-weight: 800; font-size: 1.02rem; white-space: nowrap;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+        }
+        .wa-btn:active { transform: scale(0.97); background: var(--wa-dark); }
+        .wa-btn svg { width: 22px; height: 22px; flex-shrink: 0; }
+        .call-btn {
+            flex: 0 0 auto; display: flex; align-items: center; justify-content: center; gap: 8px;
+            background: var(--call-bg); color: var(--call-text); text-decoration: none;
+            border: 1px solid var(--glass-border); padding: 16px 20px; border-radius: 16px;
+            font-weight: 800; font-size: 1.02rem; box-shadow: var(--tile-shadow);
+            backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        }
+        .call-btn:active { transform: scale(0.96); }
+        .call-btn svg { width: 20px; height: 20px; }
+
+        /* ---------- LOGIN ---------- */
+        #login-screen {
+            position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center;
+            padding: calc(var(--safe-t) + 20px) 20px calc(var(--safe-b) + 20px);
+            background: var(--bg); background-image: var(--bg-gradient); overflow-y: auto;
+        }
+        .login-card {
+            width: 100%; max-width: 380px; background: var(--glass-bg); border: 1px solid var(--glass-border);
+            border-radius: 24px; padding: 30px 22px 24px; box-shadow: var(--tile-shadow);
+            backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+        }
+        .login-card .logo-full { width: 230px; max-width: 80%; height: auto; margin: 0 auto 8px; }
+        .login-card .sub { text-align: center; color: var(--text-secondary); font-size: 0.9rem; margin: 14px 0 22px; }
+        .login-theme { position: absolute; top: calc(var(--safe-t) + 14px); right: 14px; }
+        .field-label { display: block; font-size: 0.75rem; color: var(--text-secondary); font-weight: 600; margin: 0 0 6px 2px; }
+        .input {
+            width: 100%; background: var(--input-bg); border: 1px solid var(--glass-border); color: var(--text-primary);
+            padding: 14px; border-radius: 12px; margin-bottom: 14px; outline: none; -webkit-appearance: none; appearance: none;
+        }
+        .input::placeholder { color: var(--text-secondary); opacity: 0.8; }
+        .input:focus { border-color: var(--accent); background: var(--focus-bg); }
+        select.input { background-image: linear-gradient(45deg, transparent 50%, #94a3b8 50%), linear-gradient(135deg, #94a3b8 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
+        select.input option { background: var(--surface-2); color: var(--text-primary); }
+        .pw-wrap { position: relative; }
+        .pw-wrap .input { padding-right: 56px; }
+        .pw-toggle { position: absolute; right: 6px; top: 6px; height: 38px; padding: 0 10px; background: none; border: none; color: var(--text-secondary); font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+        .err { color: var(--bad); font-size: 0.85rem; min-height: 1.2em; margin: -4px 0 10px 2px; }
+
+        .btn {
+            width: 100%; padding: 15px; border-radius: 12px; font-weight: 800; font-size: 1rem; cursor: pointer; border: none;
+            -webkit-appearance: none; appearance: none; color: var(--on-accent);
+        }
+        .btn:active { transform: scale(0.98); }
+        .btn:disabled { opacity: 0.6; }
+        .btn-primary { background: var(--accent); }
+        .btn-ghost { background: var(--glass-bg); border: 1px dashed var(--glass-border); color: var(--text-primary); }
+        .btn-plain { background: none; color: var(--text-secondary); font-weight: 600; }
+
+        /* ---------- SETTINGS SHEET ---------- */
+        #settings { position: fixed; inset: 0; z-index: 300; background: var(--surface); display: flex; flex-direction: column; }
+        .sheet-head {
+            padding: calc(var(--safe-t) + 10px) 14px 0; border-bottom: 1px solid var(--glass-border); background: var(--surface-2);
+        }
+        .sheet-title-row { display: flex; align-items: center; justify-content: space-between; max-width: 680px; margin: 0 auto; }
+        .sheet-title-row h2 { margin: 0; font-size: 1.2rem; }
+        .tabs { display: flex; gap: 4px; max-width: 680px; margin: 10px auto 0; }
+        .tab {
+            flex: 1; background: none; border: none; color: var(--text-secondary); font-weight: 700; font-size: 0.9rem;
+            padding: 12px 6px; border-bottom: 3px solid transparent; cursor: pointer;
+        }
+        .tab.active { color: var(--text-primary); border-bottom-color: var(--accent); }
+        .sheet-body { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 16px 14px 20px; }
+        .sheet-inner { max-width: 680px; margin: 0 auto; }
+        .sheet-foot { padding: 12px 14px calc(12px + var(--safe-b)); border-top: 1px solid var(--glass-border); background: var(--surface-2); }
+        .sheet-foot .btn { max-width: 680px; display: block; margin: 0 auto; }
+        .hint { font-size: 0.8rem; color: var(--text-secondary); margin: 0 0 14px; line-height: 1.4; }
+
+        .erow {
+            display: grid; grid-template-columns: 30px 68px 1fr; gap: 10px; align-items: start;
+            background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 14px;
+            padding: 12px 12px 10px 6px; margin-bottom: 12px; transition: opacity .2s;
+        }
+        .erow.off { opacity: 0.5; }
+        .erow.sortable-ghost { opacity: 0.3; }
+        .erow.sortable-chosen { border-color: var(--accent); }
+        .drag { color: var(--text-secondary); font-size: 1.3rem; text-align: center; padding-top: 22px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+        .thumb {
+            width: 68px; height: 68px; border-radius: 10px; overflow: hidden; position: relative; cursor: pointer;
+            background: var(--sk2); border: 1px dashed var(--glass-border); display: grid; place-items: center;
+        }
+        .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .thumb .ph { font-size: 0.65rem; color: var(--text-secondary); text-align: center; line-height: 1.2; padding: 4px; }
+        .thumb .cam { position: absolute; right: 3px; bottom: 3px; background: rgba(0,0,0,0.6); border-radius: 6px; font-size: 0.7rem; padding: 2px 4px; }
+        .efields .input { padding: 11px 12px; margin-bottom: 8px; border-radius: 10px; }
+        .ectrl { display: flex; gap: 8px; justify-content: flex-end; }
+        .chip {
+            background: var(--input-bg); border: 1px solid var(--glass-border); color: var(--text-primary);
+            padding: 7px 12px; border-radius: 50px; font-size: 0.78rem; font-weight: 700; cursor: pointer;
+        }
+        .chip.warn { color: var(--neutral); }
+        .chip.danger { color: var(--bad); }
+
+        .card { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+        .card h3 { margin: 0 0 12px; font-size: 1rem; }
+        .user-row { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--glass-border); }
+        .user-row:last-child { border-bottom: none; }
+        .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--avatar-bg); display: grid; place-items: center; font-weight: 800; flex-shrink: 0; }
+        .u-info { flex: 1; min-width: 0; }
+        .u-name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .u-meta { font-size: 0.78rem; color: var(--text-secondary); }
+        .badge { display: inline-block; font-size: 0.65rem; font-weight: 800; text-transform: uppercase; padding: 2px 7px; border-radius: 50px; margin-left: 4px; }
+        .badge.admin { background: var(--badge-admin-bg); color: var(--badge-admin-fg); }
+        .badge.staff { background: var(--badge-staff-bg); color: var(--good); }
+        .u-actions { display: flex; gap: 6px; flex-shrink: 0; }
+
+        /* ---------- TOAST ---------- */
+        #toast {
+            position: fixed; left: 50%; bottom: calc(96px + var(--safe-b)); transform: translateX(-50%) translateY(20px);
+            background: var(--toast-bg); border: 1px solid var(--glass-border); color: var(--toast-text); padding: 12px 18px; border-radius: 12px;
+            font-size: 0.9rem; font-weight: 600; z-index: 500; opacity: 0; pointer-events: none; transition: .25s; max-width: 90vw; text-align: center;
+        }
+        #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    </style>
+</head>
+<body>
+
+    <!-- ================= LOGIN ================= -->
+    <div id="login-screen" class="hidden">
+        <button class="round-btn login-theme theme-btn" type="button" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+        <form class="login-card" id="login-form" autocomplete="on">
+            <img class="logo logo-full" alt="Urban Casa – Timeless furniture for modern living" src="data:image/png;base64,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">
+            <div class="sub">Team sign in</div>
+
+            <label class="field-label" for="login-user">Username</label>
+            <input class="input" id="login-user" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="e.g. admin or rahul" required>
+
+            <label class="field-label" for="login-pass">Password</label>
+            <div class="pw-wrap">
+                <input class="input" id="login-pass" name="password" type="password" autocomplete="current-password" inputmode="text" placeholder="Enter password" required>
+                <button type="button" class="pw-toggle" onclick="togglePw('login-pass', this)">SHOW</button>
+            </div>
+            <div class="err" id="login-err"></div>
+            <button class="btn btn-primary" id="login-btn" type="submit">Sign In</button>
+        </form>
+    </div>
+
+    <!-- ================= APP ================= -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">
+                <img class="logo logo-mark" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAAC+CAMAAACFzfT0AAAASFBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACrhKybAAAAGHRSTlMA/mu1zIksTwAAAAAAAAAAAAAAAAAAAADN95XsAAADeUlEQVR42u3d2Y7kIAwF0GCD/f9/POpZSj1qVYfF9r2jCY/1UkcQAiG2c11Pe9o/2Gyoam/CiXPp7VdTPpyMPzhCoP2FowOatC+NCOjaGjNwtMYMlN6ogdoaM/Bt95EAR2vMQPvWhwd6b9TA77sPD5TGDdTGDbzvPyxwxocETvmAQGvkwE4OHI0bKI0cOOtrnXuAUT04PcAoYCcH+rwPc/Sh092nzjxDhnGvIX6hNvnc3Tc3wh3HmxphqG+Qb/NnVmGDPqcTT9/JZXhc5E+ahgV2ysV3AdjBPmPvQCG/Am9v0/DjwM59j+G/BJ18Dt8Cx0U+iZ0daE8PPkMMXkjs6cFnFj/AB5i7WaAHwkPJjH0/ePvc7uxrHf2OVdkvQvxi19nnMfvZDP/pFv35oJMfoc8cog/yixAtlMZ+zq/kAVFzb2OV+1XOxw1bLvaYI9wtezomZTjxNPk90CrsUR+tDxE33riZV1eOn03u2lhsct6Fyc0PY7dAwI1BLgY6O5BnkCVuJhcDjR24EuWIAZJchhK15CGAl3VyIEMf3myXTMmB+FGWyKBqDBB8Icp5ah0eCO3E2Yee0cmBsJVv4bHRBznwI8m9d2ogYr7IRhWIwQ0s3mxLasYTBmjk1+DM4Vd/1/TVXj+FA+93N92hL/l78L0VcB80JNCjL+tooEZnewYD49NNgoEj/BVPLNDj3+PFAhPehIYCJSEfOhKYkpAVCRwZCeWBQEnJWIwDGmb3K9gBDgR6UihDGLAnveCOAkpWTmoUMC2aJgg40pJ6Y4CSF44UA+x5RUlCgJIYLRUBtMxIpAigZqa9W8kpv1xIoKaW7TkHem484THQkmP1joETM+RCAj07pPUUqOmVNc6Amh9xm/3GXS8kUAtKp5wAR0XQ9wHQSmrPHAC1JCZ9H+g18d7bQCsK6t8GjqLig4nheTHVrXaBWpW1sQm0suqSe0CrS3vZA0pd4tAW0ArLh24BJ24xggRKZf3VHWBpgboNoFSm1m08k3hpgd0NYG+V+VbrwNoOXAfORNUaElhd6n4VKNU1MFeB5dm7i8D6IqdrQK9PLl4DAj4GsQR0RJH2FaA2QM7uwh8OSJX7eaBjygDPA3uDJGX32b900GcMpoGK6cBp4EB9B2IW2EAdeDdy/kr/+hxDrF8Ci99mc1/n38H7pg3Oj0Y+7b9rPwA4VjT1RE35mwAAAABJRU5ErkJggg==">
+                <img class="logo logo-word" alt="Urban Casa" src="data:image/png;base64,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">
+            </div>
+            <div class="top-actions">
+                <span class="hello staff-only" id="hello"></span>
+                <button class="round-btn theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+                <button class="round-btn hidden" id="settings-btn" onclick="openSettings()" aria-label="Admin settings">⚙️</button>
+                <button class="round-btn staff-only" onclick="logout()" aria-label="Log out">⏻</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div id="promo-banner" class="promo-banner hidden"></div>
+        <div class="grid" id="catalog-grid">
+            <div class="tile skeleton"></div><div class="tile skeleton"></div>
+            <div class="tile skeleton"></div><div class="tile skeleton"></div>
+        </div>
+    </main>
+
+    <div class="bottom-bar">
+      <div class="bar-inner">
+        <!-- Customer: call -->
+        <a id="call-btn" class="call-btn hidden" href="#" aria-label="Call Urban Casa">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+            Call
+        </a>
+        <!-- Staff / Admin: share link to customer via WhatsApp -->
+        <button id="share-btn" class="wa-btn hidden" onclick="shareCatalog()">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43M20.08 3.9A11.32 11.32 0 0 0 12.05.58C5.79.58.7 5.67.7 11.92c0 2 .52 3.95 1.52 5.67L.6 23.5l6.04-1.58a11.33 11.33 0 0 0 5.4 1.38h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+            Share Catalog on WhatsApp
+        </button>
+        <!-- Customer: inquiry -->
+        <a id="wa-inquire" class="wa-btn hidden" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43M20.08 3.9A11.32 11.32 0 0 0 12.05.58C5.79.58.7 5.67.7 11.92c0 2 .52 3.95 1.52 5.67L.6 23.5l6.04-1.58a11.33 11.33 0 0 0 5.4 1.38h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+            WhatsApp Us
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= ADMIN SETTINGS ================= -->
+    <div id="settings" class="hidden">
+        <div class="sheet-head">
+            <div class="sheet-title-row">
+                <h2>Admin Settings</h2>
+                <button class="round-btn" onclick="closeSettings()" aria-label="Close">✕</button>
+            </div>
+            <div class="tabs">
+                <button class="tab active" data-tab="catalog" onclick="switchTab('catalog')">Categories</button>
+                <button class="tab" data-tab="users" onclick="switchTab('users')">Users</button>
+                <button class="tab" data-tab="general" onclick="switchTab('general')">General</button>
+            </div>
+        </div>
+
+        <div class="sheet-body">
+            <div class="sheet-inner">
+                <!-- Categories -->
+                <section id="tab-catalog">
+                    <p class="hint">Tap a picture to change it. Drag ☰ to reorder. Pictures are auto‑optimised for fast loading on phones.</p>
+                    <div id="editor"></div>
+                    <button class="btn btn-ghost" onclick="addRow()">+ Add New Category</button>
+                </section>
+
+                <!-- Users -->
+                <section id="tab-users" class="hidden">
+                    <div class="card">
+                        <h3>Create New User</h3>
+                        <label class="field-label">Full Name</label>
+                        <input class="input" id="nu-name" placeholder="e.g. Rahul Sharma">
+                        <label class="field-label">Username (for login)</label>
+                        <input class="input" id="nu-user" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="e.g. rahul">
+                        <label class="field-label">Password</label>
+                        <div class="pw-wrap">
+                            <input class="input" id="nu-pass" type="password" autocomplete="new-password" placeholder="Min. 4 characters">
+                            <button type="button" class="pw-toggle" onclick="togglePw('nu-pass', this)">SHOW</button>
+                        </div>
+                        <label class="field-label">Access Level</label>
+                        <select class="input" id="nu-role">
+                            <option value="staff">Staff – view &amp; share catalog</option>
+                            <option value="admin">Admin – full settings access</option>
+                        </select>
+                        <div class="err" id="nu-err"></div>
+                        <button class="btn btn-primary" id="nu-btn" onclick="createUser()">Create User</button>
+                    </div>
+                    <div class="card">
+                        <h3>Team Members</h3>
+                        <div id="users-list"></div>
+                    </div>
+                </section>
+
+                <!-- General -->
+                <section id="tab-general" class="hidden">
+                    <label class="field-label">Public Catalog Website Link (used when sharing)</label>
+                    <input class="input" id="set-link" type="url" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="e.g. https://urbancasa.netlify.app">
+                    <p class="hint" style="margin-top:-6px;">Paste the https:// address where this page is hosted. This makes the link tappable in WhatsApp for every customer.</p>
+
+                    <label class="field-label">Promo Banner (leave blank to hide)</label>
+                    <input class="input" id="set-promo" placeholder="e.g. 🎉 Diwali Special: 20% Off!">
+
+                    <label class="field-label">WhatsApp Number for Customer Inquiries (country code + number)</label>
+                    <input class="input" id="set-wa" type="tel" inputmode="numeric" placeholder="e.g. 919876543210">
+
+                    <label class="field-label">Phone Number for the Call button (leave blank to use the WhatsApp number)</label>
+                    <input class="input" id="set-call" type="tel" inputmode="tel" placeholder="e.g. +91 98765 43210">
+
+                    <label class="field-label">Message sent with the catalog link</label>
+                    <textarea class="input" id="set-share" rows="3" style="resize:vertical; font-size:16px;" placeholder="Hi! Here is the Urban Casa catalog 🛋️ Browse our latest collections:"></textarea>
+
+                    <label class="field-label">Customer inquiry message</label>
+                    <input class="input" id="set-inq" placeholder="Hi Urban Casa, I saw your catalog and have an inquiry!">
+                </section>
+            </div>
+        </div>
+
+        <div class="sheet-foot" id="sheet-foot">
+            <button class="btn btn-primary" id="save-btn" onclick="saveAll()">Save All Changes</button>
+        </div>
+    </div>
+
+    <div id="toast"></div>
+
+    <script>
+    /* ===================================================================
+       CONFIG
+       =================================================================== */
+    const DB_URL = 'https://furniture-catalogue-5beec-default-rtdb.firebaseio.com';
+    const PATHS = {
+        catalog:  'urban_casa_catalog',
+        settings: 'urban_casa_settings',
+        images:   'urban_casa_images',
+        users:    'urban_casa_users'
+    };
+    const ADMIN_USER = 'admin';
+    // Hash of the admin password (1996) – the plain password is not stored in the page
+    const ADMIN_HASH = '0480118c249586f29744e5e735aceec065cb8b1ab75921b0749256cf3275896a';
+    const IMG_SIZE = 720;        // px (square) – sharp on high-res phone screens
+    const IMG_QUALITY = 0.8;
+    const SESSION_KEY = 'uc_session';
+
+    const isCustomer = new URLSearchParams(location.search).get('view') === 'customer';
+    const $ = id => document.getElementById(id);
+
+    let catalog = [];
+    let settings = {};
+    let session = null;
+
+    /* ===================================================================
+       HELPERS
+       =================================================================== */
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const genId = () => 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    const userKey = u => String(u || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '');
+
+    function toast(msg, ms = 2500) {
+        const t = $('toast'); t.textContent = msg; t.classList.add('show');
+        clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), ms);
+    }
+
+    function togglePw(id, btn) {
+        const i = $(id); const show = i.type === 'password';
+        i.type = show ? 'text' : 'password'; btn.textContent = show ? 'HIDE' : 'SHOW';
+    }
+
+    // Firebase REST (no heavy SDK = much faster first load)
+    async function api(path, method = 'GET', body) {
+        const opts = { method };
+        if (body !== undefined) { opts.body = JSON.stringify(body); opts.headers = { 'Content-Type': 'application/json' }; }
+        if (method === 'GET') opts.cache = 'no-store';
+        const r = await fetch(`${DB_URL}/${path}.json`, opts);
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+    }
+
+    // Tiny IndexedDB key-value store – keeps catalog + photos on the phone for instant repeat visits
+    const store = (() => {
+        let p;
+        const open = () => p || (p = new Promise((res, rej) => {
+            const q = indexedDB.open('urbancasa', 1);
+            q.onupgradeneeded = () => q.result.createObjectStore('kv');
+            q.onsuccess = () => res(q.result);
+            q.onerror = () => rej(q.error);
+        }));
+        return {
+            async get(k) {
+                try { const d = await open(); return await new Promise(res => { const r = d.transaction('kv').objectStore('kv').get(k); r.onsuccess = () => res(r.result); r.onerror = () => res(undefined); }); }
+                catch { return undefined; }
+            },
+            async set(k, v) { try { const d = await open(); d.transaction('kv', 'readwrite').objectStore('kv').put(v, k); } catch {} }
+        };
+    })();
+
+    // SHA-256 (uses built-in crypto when available, otherwise a JS fallback)
+    async function sha256(str) {
+        if (window.crypto && crypto.subtle) {
+            try {
+                const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+                return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+            } catch {}
+        }
+        return sha256js(str);
+    }
+    function sha256js(str) {
+        const rr = (v, n) => (v >>> n) | (v << (32 - n));
+        const H = [], K = []; let n = 2, c = 0;
+        const isP = x => { for (let i = 2; i * i <= x; i++) if (x % i === 0) return false; return true; };
+        while (c < 64) { if (isP(n)) { if (c < 8) H[c] = (Math.pow(n, 1/2) * 4294967296) | 0; K[c] = (Math.pow(n, 1/3) * 4294967296) | 0; c++; } n++; }
+        const b = new TextEncoder().encode(str), l = b.length;
+        const total = ((l + 9 + 63) >> 6) << 4, w0 = new Array(total).fill(0);
+        for (let i = 0; i < l; i++) w0[i >> 2] |= b[i] << (24 - (i % 4) * 8);
+        w0[l >> 2] |= 0x80 << (24 - (l % 4) * 8);
+        w0[total - 1] = l * 8;
+        const h = H.slice();
+        for (let j = 0; j < total; j += 16) {
+            const w = w0.slice(j, j + 16);
+            let [a, bb, cc, d, e, f, g, hh] = h;
+            for (let i = 0; i < 64; i++) {
+                if (i >= 16) {
+                    const x = w[i - 15], y = w[i - 2];
+                    w[i] = (w[i - 16] + (rr(x, 7) ^ rr(x, 18) ^ (x >>> 3)) + w[i - 7] + (rr(y, 17) ^ rr(y, 19) ^ (y >>> 10))) | 0;
+                }
+                const t1 = (hh + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & f) ^ (~e & g)) + K[i] + w[i]) | 0;
+                const t2 = ((rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & bb) ^ (a & cc) ^ (bb & cc))) | 0;
+                hh = g; g = f; f = e; e = (d + t1) | 0; d = cc; cc = bb; bb = a; a = (t1 + t2) | 0;
+            }
+            h[0] = (h[0] + a) | 0; h[1] = (h[1] + bb) | 0; h[2] = (h[2] + cc) | 0; h[3] = (h[3] + d) | 0;
+            h[4] = (h[4] + e) | 0; h[5] = (h[5] + f) | 0; h[6] = (h[6] + g) | 0; h[7] = (h[7] + hh) | 0;
+        }
+        return h.map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+    }
+    const passHash = (user, pass) => sha256(`urbancasa|${userKey(user)}|${pass}`);
+
+    function loadScript(src) {
+        return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+    }
+
+    /* ===================================================================
+       DATA LOADING (cache-first, then refresh)
+       =================================================================== */
+    function normalize(list) {
+        const arr = Array.isArray(list) ? list : Object.values(list || {});
+        return arr.filter(Boolean).map((it, i) => ({ ...it, id: it.id || ('legacy' + i) }));
+    }
+
+    const memImg = {};      // id -> {v, src}
+    const inflight = {};
+    function getImageSync(it) {
+        if (it.image) return it.image;                 // old-format data
+        const m = memImg[it.id];
+        return (m && m.v === it.imgV) ? m.src : null;
+    }
+    function getImage(it) {
+        const sync = getImageSync(it);
+        if (sync) return Promise.resolve(sync);
+        if (!it.imgV) return Promise.resolve(null);
+        const key = it.id + '@' + it.imgV;
+        if (!inflight[key]) inflight[key] = (async () => {
+            const cached = await store.get('img:' + it.id);
+            if (cached && cached.v === it.imgV) { memImg[it.id] = cached; return cached.src; }
+            const src = await api(`${PATHS.images}/${encodeURIComponent(it.id)}`).catch(() => null);
+            if (src) { const rec = { v: it.imgV, src }; memImg[it.id] = rec; store.set('img:' + it.id, rec); }
+            return src;
+        })();
+        return inflight[key];
+    }
+
+    let lastRendered = '';
+    function renderGrid(force) {
+        const grid = $('catalog-grid');
+        const items = catalog.filter(i => i.visible !== false);
+        const sig = JSON.stringify(items.map(i => [i.id, i.name, i.url, i.imgV, !!i.image]));
+        if (!force && sig === lastRendered) return;
+        lastRendered = sig;
+
+        if (!items.length) { grid.innerHTML = `<div class="empty">No categories available yet.</div>`; return; }
+
+        grid.innerHTML = items.map(it => {
+            const link = (it.url || '').trim();
+            const attrs = link ? `href="${esc(link)}" target="_blank" rel="noopener"` : '';
+            return `<a class="tile${link ? '' : ' no-link'}" ${attrs} data-id="${esc(it.id)}">
+                        <img alt="${esc(it.name)}" decoding="async">
+                        <span class="shade"></span>
+                        <span class="t-title"><span>${esc(it.name || 'Unnamed Category')}</span>${link ? '<span class="arrow">↗</span>' : ''}</span>
+                    </a>`;
+        }).join('');
+
+        grid.querySelectorAll('.tile').forEach((tile, idx) => {
+            const it = items[idx], img = tile.querySelector('img');
+            const done = () => tile.classList.add('loaded');
+            const sync = getImageSync(it);
+            if (sync) { img.classList.add('in'); img.src = sync; done(); return; }
+            getImage(it).then(src => {
+                if (!src) { done(); return; }
+                img.onload = () => { img.classList.add('in'); done(); };
+                img.src = src;
+            });
+        });
+    }
+
+    function applySettings() {
+        const banner = $('promo-banner');
+        const promo = (settings.promoText || '').trim();
+        banner.textContent = promo;
+        banner.classList.toggle('hidden', !promo);
+
+        const wa = String(settings.whatsappNumber || '').replace(/\D/g, '');
+        const inq = $('wa-inquire');
+        if (isCustomer && wa) {
+            const msg = settings.inquiryMessage || 'Hi Urban Casa, I saw your catalog and have an inquiry!';
+            inq.href = `https://wa.me/${wa}?text=${encodeURIComponent(msg)}`;
+            inq.classList.remove('hidden');
+        } else {
+            inq.classList.add('hidden');
+        }
+
+        const call = $('call-btn');
+        let tel = String(settings.callNumber || '').replace(/[^\d+]/g, '');
+        if (!tel && wa) tel = '+' + wa;
+        if (isCustomer && tel) { call.href = 'tel:' + tel; call.classList.remove('hidden'); }
+        else call.classList.add('hidden');
+    }
+
+    async function loadData() {
+        // 1) Instant: show what's saved on this phone
+        const [cc, cs] = await Promise.all([store.get('catalog'), store.get('settings')]);
+        if (cs) { settings = cs; applySettings(); }
+        if (cc) { catalog = cc; renderGrid(); }
+
+        // 2) Fresh copy from the cloud (small text only – photos load separately)
+        try {
+            const [c, s] = await Promise.all([api(PATHS.catalog), api(PATHS.settings)]);
+            settings = s || {}; applySettings(); store.set('settings', settings);
+            catalog = normalize(c); store.set('catalog', catalog); renderGrid();
+        } catch (e) {
+            console.error(e);
+            if (!cc) $('catalog-grid').innerHTML = `<div class="empty">Couldn't load the catalog. Check your internet and pull to refresh.</div>`;
+        }
+    }
+
+    /* ===================================================================
+       LOGIN / SESSION
+       =================================================================== */
+    function setSessionUI() {
+        $('login-screen').classList.toggle('hidden', !!session);
+        $('share-btn').classList.toggle('hidden', !session);
+        $('settings-btn').classList.toggle('hidden', !(session && session.role === 'admin'));
+        $('hello').textContent = session ? 'Hi, ' + (session.name || session.user).split(' ')[0] : '';
+    }
+
+    $('login-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const u = userKey($('login-user').value), p = $('login-pass').value;
+        const err = $('login-err'), btn = $('login-btn');
+        err.textContent = '';
+        if (!u || !p) { err.textContent = 'Enter username and password.'; return; }
+        btn.disabled = true; btn.textContent = 'Signing in…';
+        try {
+            const h = await passHash(u, p);
+            let s = null;
+            if (u === ADMIN_USER) {
+                if (h === ADMIN_HASH) s = { user: 'admin', name: 'Admin', role: 'admin', h };
+            } else {
+                const rec = await api(`${PATHS.users}/${u}`);
+                if (rec && rec.hash === h) s = { user: u, name: rec.name || u, role: rec.role === 'admin' ? 'admin' : 'staff', h };
+            }
+            if (!s) { err.textContent = 'Wrong username or password.'; return; }
+            session = s;
+            localStorage.setItem(SESSION_KEY, JSON.stringify(s));
+            $('login-pass').value = '';
+            setSessionUI();
+            toast('Welcome, ' + s.name + '!');
+        } catch (ex) {
+            console.error(ex); err.textContent = 'Network error. Please try again.';
+        } finally {
+            btn.disabled = false; btn.textContent = 'Sign In';
+        }
+    });
+
+    async function verifySession() {
+        // Logs out a user whose account was deleted or whose password was changed
+        if (!session) return;
+        if (session.user === ADMIN_USER) { if (session.h !== ADMIN_HASH) logout(true); return; }
+        try {
+            const rec = await api(`${PATHS.users}/${session.user}`);
+            if (!rec || rec.hash !== session.h) { logout(true); toast('Please sign in again.'); return; }
+            session.role = rec.role === 'admin' ? 'admin' : 'staff';
+            session.name = rec.name || session.user;
+            localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+            setSessionUI();
+        } catch {}
+    }
+
+    function logout(silent) {
+        if (!silent && !confirm('Log out?')) return;
+        session = null; localStorage.removeItem(SESSION_KEY);
+        closeSettings(); setSessionUI();
+    }
+
+    /* ===================================================================
+       SHARE → opens WhatsApp directly
+       =================================================================== */
+    function shareCatalog() {
+        // Use the saved public link; otherwise the current address (only if it's a real web address)
+        let base = (settings.catalogLink || '').trim();
+        if (!base && /^https?:$/.test(location.protocol)) base = location.origin + location.pathname;
+        if (!/^https?:\/\//i.test(base)) {
+            alert('This page is not opened from a website, so customers could not open the link.\n\nAdmin: go to Settings → General and paste your https:// catalog website link.');
+            return;
+        }
+        base = base.split('#')[0].replace(/[?&]view=customer/i, '');
+        const url = base + (base.includes('?') ? '&' : '?') + 'view=customer';
+        const intro = (settings.shareMessage || '').trim() || 'Hi! Here is the Urban Casa catalog 🛋️ Browse our latest collections:';
+        const waUrl = 'https://wa.me/?text=' + encodeURIComponent(intro + '\n\n' + url);
+        const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+        if (isMobile) location.href = waUrl;          // opens the WhatsApp app straight away
+        else window.open(waUrl, '_blank', 'noopener'); // desktop → WhatsApp Web
+    }
+
+    /* ===================================================================
+       ADMIN SETTINGS
+       =================================================================== */
+    let pendingImgs = {};   // id -> new dataUrl
+    let originalIds = [];
+    let sortable = null;
+
+    async function openSettings() {
+        if (!session || session.role !== 'admin') return;
+        $('settings').classList.remove('hidden'); document.body.classList.add('lock');
+        $('set-promo').value = settings.promoText || '';
+        $('set-wa').value = settings.whatsappNumber || '';
+        $('set-share').value = settings.shareMessage || '';
+        $('set-inq').value = settings.inquiryMessage || '';
+        $('set-call').value = settings.callNumber || '';
+        $('set-link').value = settings.catalogLink || (/^https?:/.test(location.protocol) ? location.origin + location.pathname : '');
+        pendingImgs = {};
+        originalIds = catalog.map(i => i.id);
+        $('editor').innerHTML = '';
+        catalog.forEach(it => $('editor').appendChild(makeRow(it)));
+        switchTab('catalog');
+        try {
+            if (!window.Sortable) await loadScript('https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js');
+            if (!sortable) sortable = new Sortable($('editor'), { handle: '.drag', animation: 150 });
+        } catch { /* reorder unavailable offline */ }
+    }
+
+    function closeSettings() {
+        $('settings').classList.add('hidden'); document.body.classList.remove('lock');
+    }
+
+    function switchTab(name) {
+        document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === name));
+        ['catalog', 'users', 'general'].forEach(t => $('tab-' + t).classList.toggle('hidden', t !== name));
+        $('sheet-foot').classList.toggle('hidden', name === 'users'); // users save instantly
+        if (name === 'users') renderUsers();
+    }
+
+    function makeRow(it) {
+        const row = document.createElement('div');
+        const visible = it.visible !== false;
+        row.className = 'erow' + (visible ? '' : ' off');
+        row.dataset.id = it.id;
+        row.dataset.visible = visible;
+        row._item = it;
+        row.innerHTML = `
+            <div class="drag" title="Drag to reorder">☰</div>
+            <label class="thumb">
+                <img alt="" class="hidden">
+                <span class="ph">Add<br>photo</span>
+                <span class="cam">📷</span>
+                <input type="file" accept="image/*" hidden>
+            </label>
+            <div class="efields">
+                <input class="input e-name" placeholder="Category name, e.g. Living Room Sofas" value="${esc(it.name)}">
+                <input class="input e-url" type="url" inputmode="url" autocapitalize="none" placeholder="Paste Google Drive link" value="${esc(it.url)}">
+                <div class="ectrl">
+                    <button type="button" class="chip warn e-vis">${visible ? '👁 Visible' : '🚫 Hidden'}</button>
+                    <button type="button" class="chip danger e-del">🗑 Delete</button>
+                </div>
+            </div>`;
+        const img = row.querySelector('.thumb img'), ph = row.querySelector('.ph');
+        const show = src => { if (src) { img.src = src; img.classList.remove('hidden'); ph.classList.add('hidden'); } };
+        getImage(it).then(show);
+
+        row.querySelector('input[type=file]').addEventListener('change', async (e) => {
+            const f = e.target.files[0]; if (!f) return;
+            ph.textContent = '…'; ph.classList.remove('hidden');
+            try { const d = await compressImage(f); pendingImgs[it.id] = d; show(d); }
+            catch { toast('Could not read that image.'); ph.innerHTML = 'Add<br>photo'; }
+            e.target.value = '';
+        });
+        row.querySelector('.e-vis').addEventListener('click', (e) => {
+            const v = row.dataset.visible !== 'true';
+            row.dataset.visible = v; row.classList.toggle('off', !v);
+            e.currentTarget.textContent = v ? '👁 Visible' : '🚫 Hidden';
+        });
+        row.querySelector('.e-del').addEventListener('click', () => {
+            if (confirm('Delete this category?')) row.remove();
+        });
+        return row;
+    }
+
+    function addRow() {
+        const row = makeRow({ id: genId(), name: '', url: '', visible: true });
+        $('editor').appendChild(row);
+        row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => row.querySelector('.e-name').focus(), 350);
+    }
+
+    // Crops to a square and saves as WebP (JPEG on older iPhones): sharp but small
+    function compressImage(file) {
+        return new Promise((res, rej) => {
+            const url = URL.createObjectURL(file);
+            const img = new Image();
+            img.onload = () => {
+                const side = Math.min(img.naturalWidth, img.naturalHeight);
+                const out = Math.min(IMG_SIZE, side);
+                const sx = (img.naturalWidth - side) / 2, sy = (img.naturalHeight - side) / 2;
+                const c = document.createElement('canvas'); c.width = out; c.height = out;
+                const ctx = c.getContext('2d');
+                ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+                ctx.drawImage(img, sx, sy, side, side, 0, 0, out, out);
+                URL.revokeObjectURL(url);
+                let d = c.toDataURL('image/webp', IMG_QUALITY);
+                if (!d.startsWith('data:image/webp')) d = c.toDataURL('image/jpeg', 0.82);
+                res(d);
+            };
+            img.onerror = () => { URL.revokeObjectURL(url); rej(); };
+            img.src = url;
+        });
+    }
+
+    async function saveAll() {
+        const btn = $('save-btn');
+        btn.disabled = true; btn.textContent = 'Saving…';
+        try {
+            const now = Date.now();
+            const rows = [...$('editor').querySelectorAll('.erow')];
+            const imgPatch = {};
+            const newCatalog = rows.map(r => {
+                const old = r._item;
+                // old-format ids get a permanent id when first saved
+                const id = old.id.startsWith('legacy') ? genId() : old.id;
+                const item = {
+                    id,
+                    name: r.querySelector('.e-name').value.trim(),
+                    url: r.querySelector('.e-url').value.trim(),
+                    visible: r.dataset.visible === 'true'
+                };
+                const newImg = pendingImgs[old.id];
+                if (newImg) { imgPatch[id] = newImg; item.imgV = now; memImg[id] = { v: now, src: newImg }; }
+                else if (old.image) { imgPatch[id] = old.image; item.imgV = now; memImg[id] = { v: now, src: old.image }; } // move old photos to fast storage
+                else if (old.imgV) {
+                    item.imgV = old.imgV;
+                    if (id !== old.id) { const m = memImg[old.id]; if (m) { imgPatch[id] = m.src; memImg[id] = m; } }
+                }
+                return item;
+            });
+            const keptIds = new Set(rows.map(r => r._item.id));
+            originalIds.forEach(id => { if (!keptIds.has(id) && !id.startsWith('legacy')) imgPatch[id] = null; });
+
+            const newSettings = {
+                promoText: $('set-promo').value.trim(),
+                whatsappNumber: $('set-wa').value.replace(/\D/g, ''),
+                shareMessage: $('set-share').value.trim(),
+                inquiryMessage: $('set-inq').value.trim(),
+                catalogLink: $('set-link').value.trim(),
+                callNumber: $('set-call').value.replace(/[^\d+]/g, '')
+            };
+            if (newSettings.catalogLink && !/^https?:\/\/[^\s]+\.[^\s]+/i.test(newSettings.catalogLink)) {
+                alert('The catalog link must be a full web address starting with https://');
+                switchTab('general'); return;
+            }
+
+            // Photos first, so customers never see a tile pointing to a photo that isn't uploaded yet
+            if (Object.keys(imgPatch).length) await api(PATHS.images, 'PATCH', imgPatch);
+            await Promise.all([api(PATHS.catalog, 'PUT', newCatalog), api(PATHS.settings, 'PUT', newSettings)]);
+
+            Object.keys(imgPatch).forEach(id => { if (imgPatch[id]) store.set('img:' + id, memImg[id]); });
+            catalog = newCatalog; settings = newSettings;
+            store.set('catalog', catalog); store.set('settings', settings);
+            applySettings(); renderGrid(true);
+            closeSettings(); toast('✅ Changes saved');
+        } catch (e) {
+            console.error(e); alert('Error saving. Check your internet or Firebase rules.');
+        } finally {
+            btn.disabled = false; btn.textContent = 'Save All Changes';
+        }
+    }
+
+    /* ----- Users ----- */
+    async function renderUsers() {
+        const list = $('users-list');
+        list.innerHTML = `<div class="u-meta" style="padding:10px 0;">Loading…</div>`;
+        let users = {};
+        try { users = (await api(PATHS.users)) || {}; } catch { list.innerHTML = `<div class="err">Couldn't load users.</div>`; return; }
+        const rows = [`
+            <div class="user-row">
+                <div class="avatar">A</div>
+                <div class="u-info"><div class="u-name">Main Admin <span class="badge admin">Admin</span></div><div class="u-meta">@admin · built‑in</div></div>
+            </div>`];
+        Object.entries(users).sort((a, b) => (a[1].name || a[0]).localeCompare(b[1].name || b[0])).forEach(([k, u]) => {
+            const role = u.role === 'admin' ? 'admin' : 'staff';
+            rows.push(`
+            <div class="user-row">
+                <div class="avatar">${esc((u.name || k).charAt(0).toUpperCase())}</div>
+                <div class="u-info"><div class="u-name">${esc(u.name || k)} <span class="badge ${role}">${role}</span></div><div class="u-meta">@${esc(k)}</div></div>
+                <div class="u-actions">
+                    <button class="chip" onclick="resetPassword('${esc(k)}')">🔑</button>
+                    <button class="chip danger" onclick="deleteUser('${esc(k)}')">🗑</button>
+                </div>
+            </div>`);
+        });
+        if (rows.length === 1) rows.push(`<div class="u-meta" style="padding:10px 0;">No team members yet. Create one above.</div>`);
+        list.innerHTML = rows.join('');
+    }
+
+    async function createUser() {
+        const err = $('nu-err'), btn = $('nu-btn');
+        const name = $('nu-name').value.trim();
+        const raw = $('nu-user').value.trim();
+        const u = userKey(raw);
+        const p = $('nu-pass').value;
+        const role = $('nu-role').value;
+        err.textContent = '';
+        if (!u) { err.textContent = 'Enter a username.'; return; }
+        if (u !== raw.toLowerCase()) { err.textContent = 'Username can only use letters, numbers, - and _ (no spaces).'; return; }
+        if (u === ADMIN_USER) { err.textContent = '"admin" is reserved.'; return; }
+        if (p.length < 4) { err.textContent = 'Password must be at least 4 characters.'; return; }
+        btn.disabled = true; btn.textContent = 'Creating…';
+        try {
+            const exists = await api(`${PATHS.users}/${u}`);
+            if (exists) { err.textContent = 'That username is already taken.'; return; }
+            await api(`${PATHS.users}/${u}`, 'PUT', { name: name || u, role, hash: await passHash(u, p), created: Date.now() });
+            $('nu-name').value = ''; $('nu-user').value = ''; $('nu-pass').value = ''; $('nu-role').value = 'staff';
+            toast(`✅ User "${u}" created`);
+            renderUsers();
+        } catch (e) { console.error(e); err.textContent = 'Could not create user. Check your internet.'; }
+        finally { btn.disabled = false; btn.textContent = 'Create User'; }
+    }
+
+    async function resetPassword(u) {
+        const p = prompt(`New password for "${u}" (min. 4 characters):`);
+        if (p === null) return;
+        if (p.length < 4) { alert('Password must be at least 4 characters.'); return; }
+        try { await api(`${PATHS.users}/${u}`, 'PATCH', { hash: await passHash(u, p) }); toast('🔑 Password updated'); }
+        catch { alert('Could not update password.'); }
+    }
+
+    async function deleteUser(u) {
+        if (!confirm(`Delete user "${u}"? They will be logged out.`)) return;
+        try { await api(`${PATHS.users}/${u}`, 'DELETE'); toast('User deleted'); renderUsers(); }
+        catch { alert('Could not delete user.'); }
+    }
+
+    /* ===================================================================
+       THEME
+       =================================================================== */
+    function currentTheme() { return document.documentElement.getAttribute('data-theme') || 'dark'; }
+    function paintTheme() {
+        const t = currentTheme();
+        document.querySelectorAll('.theme-btn').forEach(b => { b.textContent = t === 'dark' ? '☀️' : '🌙'; b.title = t === 'dark' ? 'Light theme' : 'Dark theme'; });
+        $('meta-theme').setAttribute('content', t === 'dark' ? '#0f172a' : '#f6f4f0');
+    }
+    function toggleTheme() {
+        const t = currentTheme() === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+        try { localStorage.setItem('uc_theme', t); } catch {}
+        paintTheme();
+    }
+    paintTheme();
+
+    /* ===================================================================
+       START
+       =================================================================== */
+    (function boot() {
+        if (isCustomer) {
+            document.querySelectorAll('.staff-only').forEach(el => el.classList.add('hidden'));
+        } else {
+            try { session = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null'); } catch { session = null; }
+            setSessionUI();
+            verifySession();
+        }
+        loadData();
+    })();
+    </script>
+</body>
+</html>
